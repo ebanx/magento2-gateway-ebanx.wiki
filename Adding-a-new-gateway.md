@@ -271,6 +271,28 @@ Just follow these steps replacing {method} and {Method}. Also, remember to commi
 
 	`// TODO: Abstract this logic to make it easy to create a new gateway`
 
+## Info Block
+
+1. Create the Block class on `Block/Info/{Method}.php`:
+
+	```php
+	<?php
+	namespace Ebanx\Payments\Block\Info;
+	
+	class {Method} extends AbstractInfo
+	{
+	    /**
+	     * @var String
+	     */
+	    protected $_template = 'Ebanx_Payments::info/ebanx_{method}.phtml';
+	}
+	```
+
+1. Create the template files:
+
+	1. `view/frontend/templates/info/ebanx_{method}.phtml`
+	2. `view/adminhtml/templates/info/ebanx_{method}.phtml`
+
 ## Thank You Page	
 
 1. Add new method thank you page the the children of the success page in `view/frontend/layout/checkout_onepage_success.xml`:
