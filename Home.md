@@ -1,1 +1,5 @@
-Welcome to the magento2-gateway-ebanx wiki!
+# Summary
+* [Adding a new gateway](Adding-a-new-gateway)
+* [Adding a new gateway](Adding-a-new-gateway)
+* [Adding a new gateway](Adding-a-new-gateway)
+* [Adding a new gateway](Adding-a-new-gateway)
