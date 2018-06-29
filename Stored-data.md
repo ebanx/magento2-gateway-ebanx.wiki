@@ -1,5 +1,3 @@
-# Stored data
-
 Every order made through one of the modules payment methods store the response data, when successfull, in the `additional_information` order field.
 
 This way, it is possible to access this data at any moment through the `getAdditionalInformation` method, from the Order Model, using `transaction_data` as a parameter. E.g.:
