@@ -1,5 +1,3 @@
-# Tests
-
 For every unit test included in project, just run:
 
 ```
