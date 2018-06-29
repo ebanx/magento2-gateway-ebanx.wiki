@@ -1,5 +1,3 @@
-# Payment Provider Gateway
-
 Since version 2.1.x Magento changed the payment flow system. In the current system, instead of using "Facade" objects for payment methods implementation, we make a virtual configuration of our methods, using some design patterns, such as Composite, Command, Command Pool, among others.
 
 In this new API there are some types of objects to be implemented for each payment method:
